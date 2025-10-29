@@ -1,0 +1,33 @@
+    <!-- Load Tailwind CSS from CDN for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 
+    
+    * -----------------------------------------------------------------------
+    * SECTION FOR EXTERNAL CSS FILE (e.g., styles.css) - START
+    * -----------------------------------------------------------------------
+    * Copy the content within this <style> block into your styles.css file.
+    * Note: This application relies heavily on Tailwind classes in the HTML itself.
+    -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb; /* bg-gray-50 */
+        }
+        /* Specific calendar grid styles */
+        .calendar-grid {
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+        }
+        /* Style for the modal overlay */
+        .modal-overlay {
+            background-color: rgba(107, 114, 128, 0.75); /* bg-gray-600 bg-opacity-75 */
+        }
+        /* Hide the modal by default until JavaScript shows it */
+        .modal-hidden {
+            display: none;
+        }
+    </style>
+    <!-- 
+    * -----------------------------------------------------------------------
+    * SECTION FOR EXTERNAL CSS FILE (e.g., styles.css) - END
+    * -----------------------------------------------------------------------
+    -->
